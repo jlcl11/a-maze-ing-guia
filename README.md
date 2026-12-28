@@ -1,6 +1,6 @@
-# A-Maze-ing: material de estudio
+# A-Maze-ing: código y material de estudio
 
-Apuntes para entender un generador de laberintos en Python, hecho como proyecto de 42. Este repositorio está pensado para usarlo como fuente en NotebookLM.
+Código y apuntes de un generador de laberintos en Python, hecho como proyecto de 42. Este repositorio está pensado para usarlo como fuente en NotebookLM.
 
 ## Lo que más me cuesta: las fases 4, 5 y 6
 
@@ -39,12 +39,32 @@ Lo que necesito entender bien:
 | [readme_fase4_5_6.md](readme_fase4_5_6.md) | Las fases 4, 5 y 6 juntas y despacio | **La principal** |
 | [guia_fase4.md](guia_fase4.md) | Más detalle de la fase 4: los bits | Alta |
 | [guia_fase5.md](guia_fase5.md) | Más detalle de la fase 5: la pila y la semilla | Alta |
+| [codigo_completo.md](codigo_completo.md) | Todo el código en un solo documento | Alta |
 | [guia_fase2.md](guia_fase2.md) | Cómo se guarda un laberinto con números | Base |
 | [guia_fase3.md](guia_fase3.md) | Cómo se dibuja en la terminal | Base |
 | [guia_jose.md](guia_jose.md) | Plan de todas las fases | Contexto |
 | [tasks.md](tasks.md) | Reparto de tareas | Contexto |
 
 Las fases 4, 5 y 6 ya están hechas. De la 7 en adelante, `guia_jose.md` describe lo que falta por hacer. Si dos documentos no coinciden, vale `readme_fase4_5_6.md`.
+
+## El código
+
+| Archivo | Qué hace |
+|---|---|
+| [mazegen/generator.py](mazegen/generator.py) | El generador. **Aquí están las fases 4, 5 y 6** |
+| [mazegen/constants.py](mazegen/constants.py) | Los valores de las paredes y las direcciones |
+| [mazegen/errors.py](mazegen/errors.py) | Los errores del paquete |
+| [tests/](tests/) | Los tests y las herramientas para ver laberintos |
+| [docu/camara_lenta.py](docu/camara_lenta.py) | Enseña el laberinto paso a paso |
+| [a_maze_ing.py](a_maze_ing.py) y [app/](app/) | El programa principal, hecho por Compi. Sin terminar |
+| [maze_analyzer.py](maze_analyzer.py) | El analizador que da 42 para comprobar laberintos |
+
+Para probarlo:
+
+```bash
+python3 -m docu.camara_lenta 3 2 4
+python3 -m tests.preview 20 15 42 True
+```
 
 "Compi" es la otra persona del equipo.
 

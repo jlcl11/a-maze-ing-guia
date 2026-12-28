@@ -1,0 +1,7 @@
+en.subject.pdf
+__pycache__/
+.venv/
+.mypy_cache/
+maze.txt
+amazing.pdf
+.pytest_cache/
