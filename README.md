@@ -4,7 +4,7 @@ Código y apuntes de un generador de laberintos en Python, hecho como proyecto d
 
 ## Lo que más me cuesta: las fases 4, 5 y 6
 
-**Es en lo que hay que centrarse.** Está todo en [readme_fase4_5_6.md](readme_fase4_5_6.md), que es el documento principal.
+**Es en lo que hay que centrarse.** El documento principal es [manual_completo.md](manual_completo.md); [readme_fase4_5_6.md](readme_fase4_5_6.md) es una versión más corta.
 
 | Fase | Qué hace | Comparación | Método |
 |---|---|---|---|
@@ -36,7 +36,9 @@ Lo que necesito entender bien:
 
 | Documento | Qué contiene | Importancia |
 |---|---|---|
-| [readme_fase4_5_6.md](readme_fase4_5_6.md) | Las fases 4, 5 y 6 juntas y despacio | **La principal** |
+| [manual_completo.md](manual_completo.md) | Todo desde cero: operaciones, algoritmos, defensa y ejercicios | **La principal** |
+| [readme_fase4_5_6.md](readme_fase4_5_6.md) | Las fases 4, 5 y 6 juntas y despacio | Alta |
+| [CONTEXTO.md](CONTEXTO.md) | Por dónde va el proyecto y cómo montarlo en otro equipo | Contexto |
 | [guia_fase4.md](guia_fase4.md) | Más detalle de la fase 4: los bits | Alta |
 | [guia_fase5.md](guia_fase5.md) | Más detalle de la fase 5: la pila y la semilla | Alta |
 | [codigo_completo.md](codigo_completo.md) | Todo el código en un solo documento | Alta |
@@ -45,7 +47,7 @@ Lo que necesito entender bien:
 | [guia_jose.md](guia_jose.md) | Plan de todas las fases | Contexto |
 | [tasks.md](tasks.md) | Reparto de tareas | Contexto |
 
-Las fases 4, 5 y 6 ya están hechas. De la 7 en adelante, `guia_jose.md` describe lo que falta por hacer. Si dos documentos no coinciden, vale `readme_fase4_5_6.md`.
+Las fases 4, 5 y 6 ya están hechas. De la 7 en adelante, `guia_jose.md` describe lo que falta por hacer. Si dos documentos no coinciden, vale `manual_completo.md`.
 
 ## El código
 
@@ -55,13 +57,17 @@ Las fases 4, 5 y 6 ya están hechas. De la 7 en adelante, `guia_jose.md` describ
 | [mazegen/constants.py](mazegen/constants.py) | Los valores de las paredes y las direcciones |
 | [mazegen/errors.py](mazegen/errors.py) | Los errores del paquete |
 | [tests/](tests/) | Los tests y las herramientas para ver laberintos |
-| [docu/camara_lenta.py](docu/camara_lenta.py) | Enseña el laberinto paso a paso |
+| [docu/](docu/) | Los programas a cámara lenta |
 | [a_maze_ing.py](a_maze_ing.py) y [app/](app/) | El programa principal, hecho por Compi. Sin terminar |
 | [maze_analyzer.py](maze_analyzer.py) | El analizador que da 42 para comprobar laberintos |
 
 Para probarlo:
 
 ```bash
+python3 -m docu.ver_martillo
+python3 -m docu.ver_explorador 3 2 4
+python3 -m docu.ver_codigo 3 2 4
+python3 -m docu.ver_42 9 7
 python3 -m docu.camara_lenta 3 2 4
 python3 -m tests.preview 20 15 42 True
 ```
